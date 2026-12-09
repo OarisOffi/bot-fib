@@ -1,0 +1,17 @@
+{
+  "name": "mirano-fib-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot Discord francophone de gestion du FIB Mirano RP",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "check": "node --check src/index.js && node --check src/commands.js && node --check src/deploy-commands.js && node --check src/json-db.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.6.1"
+  }
+}
